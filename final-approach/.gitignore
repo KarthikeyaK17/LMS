@@ -1,0 +1,8 @@
+backend/.env
+backend/leads.db*
+backend/__pycache__/
+frontend/.env
+frontend/dist/
+frontend/node_modules/
+*.pyc
+*.zip
